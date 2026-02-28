@@ -1,2 +1,2 @@
 # licence
-licencela bu
+keydeneme
